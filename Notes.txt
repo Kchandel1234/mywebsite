@@ -1,0 +1,260 @@
+Basic Selector
+
+Selector
+                                                                                      Note=> css m joh cheez baad m hoti h uski priority zyada hoti h
+h1{                                                                                          mtlb ki joh cheez baad m likhi jati uski baat mnte hai
+color:red;
+}
+
+color=> red;
+
+color=> property
+red;=> value
+
+1. <h1 style="color: red;">Hellow World! </h1> => yeh hota h inline css ki property'
+
+
+2. <style> Tag
+
+Writing css in seprate document
+
+!. Inline
+2.<style>
+3.stylesheet
+
+Color Property
+
+Used to set the color of foreground
+
+foreground=> joh samne k cheex aar ahi h
+
+foreground m kya kya ayenga for example- text,button,link
+
+
+Background Color Property
+Used to set the color of background
+
+body{
+background-color:yellow;
+}
+
+Color System
+
+R.G.B => Red green blue
+
+or color ki range0 se 255 thk hoti h
+
+or hum isko code mai aise likhte hai
+
+body{
+background-color: rgb 255,200, 0};
+
+Hex system
+
+Hex system bhi rgb ki value value he set krta hai
+ Hex m 0se 15 thk value rhti h
+
+Hex m color aise likhte hai #00ff00
+                             Red=>ye phele doh digital ko target krta h
+                             green=> yeh ff wale ko target krta h
+                             Blue=> yeh last wale ko 00 ko target krta h
+
+Selectors
+
+Universal selector => *=> isko bolte Asterix
+                         &=> ampersand
+
+*=> iska mtlb hai ki jb hum yeh likhte h
+       *{ color:red;
+}   toh sabka color red hojayenga bs background ko chodh ke
+
+Element Selelctor
+
+ Elements ko stylish krta h voh Element Selector
+
+ex- h1{
+color:green;}
+ 
+ID Selector
+jitne bhi element hote hai html m unko specific id dete hai
+
+Id mtlb unique name
+jaise class  mhota h ek ka rajat ek naam kunal
+
+id mtlb individual naam hogaya mtlb alag alag naam
+
+ager naam k hisab se css property set krni h
+toh phele likhte hai #
+
+#headingone{color:green;
+}
+
+Class Selector
+.
+multiple element ko same id select krni hoti h toh hum unko same class m dal skte hai
+
+
+Q. Create a simple div with and id "box".
+Add some text content inside the div.
+Set it background color to blue
+
+Q. Create 3 heading with h1,h2,h3
+ Give them all a class heading and set color of heading to red  .
+
+
+Q. Create a button & set its background color to:
+  .green using css stylesheet
+  . blue using <style> tag
+  .pink using inline style
+
+Text Properties
+
+text align
+
+text align: left/right/center                                                         Note=> Lorem generate Lorem*100
+
+
+               
+
+
+Text k ander joh bhar wala tag woh parent tag hota h ex-
+<div>  => bhar wale tag ko hum parent tag khedete hai
+<p>   => ander wale tag ko hum child tag kehdete hai
+</div>
+
+
+Text Properties
+
+text-decoration- underline/overline/line-through
+
+underline=> ek neeche line ajayengi
+overline=> text k upper line  ajayengi aise bhi ker skte hai blue underline   Note=> sab ke liye Mdn refrence per                                           
+line-through=> mtlb khatt k dikhana 
+
+Font-weight
+
+Font-weight- normal/bold/italic/light   Note=> lighter shade hoti h 100  darkest hoti 900  (100-900 range m bs SARA AJATA H)or bold hota 400
+
+Text-properties 
+
+FontFamily  	
+
+Font-family: arial
+
+font-family:arial,roboto
+
+Units in css
+
+ 2 type of units Relative unit and absolute unit
+
+Absolute unit => size ko measure krne ke liye bhot saare hote hai
+
+cm,in,mm,
+
+mstly used hota hai pixel (px)
+
+1 inch = 2.54cm
+
+                                                                             Note=> jab hum sabo ke use krna             padhta usko hum universal selector lgta h
+
+Text properties
+
+Line Height
+  
+line height:40px isse honga ki line m space badhta raha hai
+normal krunga toh by default ajayengi jitni aati h
+
+text-transform
+ 
+text-transform - uppercase/lowercase/capitalize/none
+
+capitalize se phele word capitalize ho jayenga
+
+ager sab ke liye font ek jaise rkhna h
+* {font-family
+}
+
+Q. Create a heading centred on the page with all of its text capitalized by default
+
+Q. Set the font family of all the content in the document to "Times New Roman"
+
+Q. Create on div inside another div.
+Set id & text "outer" for the first one & "inner" for the second one.
+Set the outher div text size to 25px & inner div text size to 10px.
+
+Box Model in CSS
+
+Height, Width, Border Padding Margin
+
+ Padding=> ager koi bi content ho uske around  space ho usko hum padding khte hai 
+
+Margin=> Ek or dusre box k beech m space hota h usko hum margin khete hai 
+
+Height 
+
+By Default it sets the content area height of the element 
+
+Border
+Used to set an element's border
+
+border-width:2px;
+
+border-style: solid/dotted/dashed 
+
+border-style: solid; isse charo traf border k line bn jayengi
+
+border-color:black;
+
+ <br> hota space k liye bhi 
+
+Border Shorthand
+  
+Border : 2px solid black;
+         with style color
+
+Border Radius
+border radius corner round kr skte hai
+Used to round the corner of an element's other border edge
+
+border-radius : 10px;
+border-radius : 50%;
+
+
+Padding 
+
+Padding-right
+Padding-left
+               Jab bhi koi box hota hai toh uss box ki ander boundhary yani joh border or content k 
+                             k beech m joh space isse hum padding khete hai
+Padding-top
+Padding-bottom               Padding ko hum pixel m bhi de skte hai  px 
+                             Padding space hota h	
+
+Padding Shorthand
+
+padding 1px 2px 3px 4px top,right,bottom,left
+
+Margin
+
+ 2 box k beech ka area hota h
+
+Margin-right
+Margin-left
+Margin-top
+Margin-bottom
+
+Practice set-3
+
+Q. Create a div with height & width of 100px. Set its background color to green &  the border radius of 50%
+
+Q. Create a following navbar
+
+* {
+    margin: 0;
+    padding:0;
+    color:white
+}
+
+suru mai white isliye ki sare text ka color white ho 
+
+2:28:06

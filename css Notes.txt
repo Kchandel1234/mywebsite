@@ -1,0 +1,31 @@
+Basic Selector
+
+Selector
+
+h1{
+color:red;
+}
+
+color=> red;
+
+color=> property 
+red;=> value
+
+1. <h1 style="color: red;">Hellow World! </h1> => yeh hota h inline css ki property'
+
+
+2. <style> Tag
+
+Writing css in seprate document
+
+!. Inline
+2.<style> 
+3.stylesheet 
+
+Color Property
+
+Used to set the color of foreground
+
+foreground=> joh samne k cheex aar ahi h
+
+foreground m kya kya ayenga for example- text,button,link
